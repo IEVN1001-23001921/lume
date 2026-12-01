@@ -1,0 +1,26 @@
+{
+  "name": "LUME - Velas Aromáticas Artesanales",
+  "short_name": "LUME",
+  "description": "Sistema de gestión, producción y comercialización de velas aromáticas artesanales.",
+  "theme_color": "#624632",
+  "background_color": "#F8F3EB",
+  "display": "standalone",
+  "orientation": "any",
+  "scope": "./",
+  "start_url": "./",
+  "lang": "es-MX",
+  "icons": [
+    {
+      "src": "icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

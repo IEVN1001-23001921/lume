@@ -1,0 +1,74 @@
+
+{
+  "$schema": "./node_modules/@angular/service-worker/config/schema.json",
+  "index": "/index.html",
+  "navigationRequestStrategy": "performance",
+  "navigationUrls": [
+    "/**",
+    "!/**/*.*",
+    "!/**/*__*",
+    "!/**/*__*/**",
+    "!/api",
+    "!/api/**"
+  ],
+  "assetGroups": [
+    {
+      "name": "lume-app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "resources": {
+        "files": [
+          "/favicon.ico",
+          "/index.html",
+          "/manifest.webmanifest",
+          "/*.css",
+          "/*.js"
+        ]
+      }
+    },
+    {
+      "name": "lume-recursos",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "resources": {
+        "files": [
+          "/**/*.png",
+          "/**/*.jpg",
+          "/**/*.jpeg",
+          "/**/*.webp",
+          "/**/*.svg",
+          "/**/*.ico",
+          "/**/*.woff",
+          "/**/*.woff2",
+          "/**/*.ttf"
+        ]
+      }
+    },
+    {
+      "name": "lume-fuentes",
+      "installMode": "lazy",
+      "updateMode": "lazy",
+      "resources": {
+        "urls": [
+          "https://fonts.googleapis.com/**",
+          "https://fonts.gstatic.com/**"
+        ]
+      }
+    }
+  ],
+  "dataGroups": [
+    {
+      "name": "lume-catalogo-offline",
+      "version": 3,
+      "urls": [
+        "/api/catalogo/productos$"
+      ],
+      "cacheConfig": {
+        "maxSize": 50,
+        "maxAge": "1d",
+        "timeout": "5s",
+        "strategy": "freshness"
+      }
+    }
+  ]
+}
